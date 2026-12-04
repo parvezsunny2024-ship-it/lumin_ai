@@ -84,3 +84,18 @@ My goal is to explore Artificial Intelligence, Python development, and voice-bas
 Built with Python and curiosity. 🚀
 
 ⭐ If you find this project interesting, feel free to explore the repository!
+
+
+
+
+
+Spacial you find this project interesting, feel free to explore the repository! Your feedback and contributions are always welcome.
+
+
+
+
+Human can do anything if they want <<<<<<<<<<https://github.com/codecrafters-io/build-your-own-x>>>>>>>>>
+
+
+
+
